@@ -1,0 +1,9 @@
+# Hughes Living Staging
+# The Sitemap URL uses the current GitHub Pages address. When the custom
+# domain is attached, change it here, in sitemap.xml, in the canonical tags,
+# and in publicBase in config.js.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://jhughes281.github.io/hughes-living-staging/sitemap.xml

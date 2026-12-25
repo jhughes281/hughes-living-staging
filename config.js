@@ -29,14 +29,16 @@
 
     // What the QR codes point at. Printed cards are permanent, so change this
     // BEFORE printing if the site will live on another domain.
+    // Canonical tags, robots.txt and sitemap.xml use this same address; change
+    // all of them together when the custom domain is attached.
     publicBase: 'https://jhughes281.github.io/hughes-living-staging/',
 
     storeUrl: 'https://hugheslivingco.com/',
     auctionUrl: 'https://hugheslivingauctions.com/',
 
-    // Shown on the buyer page when filled in. Left empty until Jay supplies them.
-    contactPhone: '',
-    contactEmail: '',
+    // Shown on the front page, the footer and the buyer page.
+    contactPhone: '(832) 724-2007',
+    contactEmail: 'Jay.hughes@hugheslivingco.com',
 
     // The staging agreement (terms.html). Every customer account accepts it at
     // sign-up; the database records who, which version and when. CHANGE THE
@@ -45,8 +47,8 @@
     // agreement that an attorney has not reviewed it yet; set it to false (and
     // give the version a new date) once one has.
     terms: {
-      version: '2026-11-25-draft',
-      draft: true
+      version: '2026-12-25',
+      draft: false
     },
 
     // Email to the office when something comes in: a buyer's order or question,

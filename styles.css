@@ -438,6 +438,8 @@ a.hrow:hover{ background:var(--cream); }
 .shot figcaption{ font-family:var(--f-disp); font-style:italic; font-size:1.2rem; color:var(--ink); padding-top:.5rem; }
 .shot--lead figcaption{ font-size:1.5rem; }
 .gallery__fine{ margin-top:1rem; }
+.gallery .foot a, .terms .foot a{ display:inline-flex; align-items:center; min-height:44px; }
+.terms .foot{ border-top:1px solid var(--ink); }
 
 .viewer{ border:0; padding:0; background:transparent; width:100vw; height:100dvh; max-width:none; max-height:none; margin:0; }
 .viewer::backdrop{ background:rgba(20,19,16,.93); }
@@ -773,8 +775,9 @@ body[data-role] .step--next .step__s{ color:var(--role); }
 .front .head{ margin-bottom:1.6rem; }
 
 .fend{ padding-block:3.5rem; }
+.fend__contact, .foot__reach{ display:flex; flex-wrap:wrap; align-items:center; gap:.15rem 1rem; }
 .fend__contact{ margin:1.4rem 0 0; }
-.fend__contact a{ display:inline-flex; align-items:center; min-height:44px; }
+.fend__contact a, .foot__reach a{ display:inline-flex; align-items:center; min-height:44px; }
 .front .foot{ margin-top:0; border-top:0; }
 .front .foot a{ display:inline-flex; align-items:center; min-height:44px; }
 

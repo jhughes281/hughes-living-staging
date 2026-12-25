@@ -96,11 +96,9 @@ next time each customer signs in they see the agreement and nothing else until
 they accept the new one. The office Accounts tab shows what each account
 accepted. Staff accept nothing.
 
-**The wording is a draft and has not been reviewed by an attorney**
-(`terms.draft: true` shows that notice on the page). It commits Hughes Living
-to things only Jay can decide: the customer pays repair cost or tag price for
-damage, the credit reverses on a refund, liability is capped at the staging
-fee, Texas law. Have it reviewed, then set `draft: false` and a new version.
+The public draft notice is off (`terms.draft: false`). The agreement names
+Hughes Living Co. LLC as the contracting party. Change the wording, change
+`terms.version`.
 
 ## QR page opens, and payment links
 
@@ -145,6 +143,9 @@ explains; `?backend=supabase` switches).
    Verify by querying for `stg_houses`, not by reading the result banner.
 2. Publish this folder to GitHub Pages. `publicBase` in `config.js` is the
    address printed into every QR code, so set it before printing cards.
+   Canonical tags, `robots.txt` and `sitemap.xml` use the same GitHub Pages
+   URL; change those together when the custom domain is attached. Contact
+   phone and email live in `config.js` and in the public footers.
 3. Sign in on `index.html` with an auction office account (`bidders.is_staff`).
    Customers create their own accounts from the same page. Sign-ups share the
    auction project's users, so each also gets an auction paddle, and whether a

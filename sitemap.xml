@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hughes Living Staging. URLs use the current GitHub Pages address.
+     When the custom domain is attached, change the host here, in robots.txt,
+     in the canonical tags, and in publicBase in config.js. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://jhughes281.github.io/hughes-living-staging/</loc>
+  </url>
+  <url>
+    <loc>https://jhughes281.github.io/hughes-living-staging/gallery.html</loc>
+  </url>
+  <url>
+    <loc>https://jhughes281.github.io/hughes-living-staging/terms.html</loc>
+  </url>
+</urlset>

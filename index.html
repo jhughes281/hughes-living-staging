@@ -8,7 +8,9 @@
 <meta property="og:title" content="Hughes Living Staging">
 <meta property="og:description" content="Home staging where every piece is for sale. Buyers scan a QR code in the house and buy what they like.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://jhughes281.github.io/hughes-living-staging/">
 <meta property="og:image" content="https://jhughes281.github.io/hughes-living-staging/img/looks/look-open-plan.webp">
+<link rel="canonical" href="https://jhughes281.github.io/hughes-living-staging/">
 <link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
 <script>
   /* Old links to the app, and emailed sign-in links, used to land here. Anything
@@ -18,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Courier+Prime:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=18">
+<link rel="stylesheet" href="styles.css?v=19">
 </head>
 <body class="front" id="top">
 <a class="skip" href="#main">Skip to the page</a>
@@ -166,28 +168,34 @@
         <a class="btn" href="app.html">Start a staging</a>
         <a class="btn btn--ghost" href="app.html">Sign in</a>
       </div>
-      <p class="fend__contact" id="contact" hidden></p>
+      <p class="fend__contact" id="contact"><span>Or reach us:</span> <a href="tel:+18327242007">(832) 724-2007</a> <a href="mailto:Jay.hughes@hugheslivingco.com">Jay.hughes@hugheslivingco.com</a></p>
     </div>
   </section>
 </main>
 
 <footer class="wrap foot">
   <p class="foot__mark">Hughes Living <em>Staging</em></p>
+  <p>Hughes Living Co. LLC</p>
   <p>Furniture from <a href="https://hugheslivingco.com/">Hughes Living Co.</a> and <a href="https://hugheslivingauctions.com/">Hughes Living Auctions</a>.</p>
+  <p class="foot__reach"><a href="tel:+18327242007">(832) 724-2007</a> <a href="mailto:Jay.hughes@hugheslivingco.com">Jay.hughes@hugheslivingco.com</a></p>
   <p><a href="gallery.html">Gallery</a> · <a href="terms.html">Staging Agreement</a> · <a href="app.html">Sign in</a></p>
 </footer>
 
-<script src="config.js?v=9"></script>
+<script src="config.js?v=10"></script>
 <script>
   (function () {
     var C = window.HLS_CONFIG || {};
     var pct = Number(C.saleCreditPct) || 0;
     if (pct) { document.getElementById('pct').textContent = pct; document.getElementById('credit').hidden = false; }
-    // contact details show only once they are filled in (config.js)
+    // Keep the closing contact line in step with config.js.
     var bits = [];
-    if (C.contactPhone) bits.push('<a href="tel:' + String(C.contactPhone).replace(/[^\d+]/g, '') + '">' + String(C.contactPhone).replace(/[<>&]/g, '') + '</a>');
+    if (C.contactPhone) {
+      var tel = String(C.contactPhone).replace(/[^\d+]/g, '');
+      if (tel.length === 10) tel = '+1' + tel;
+      bits.push('<a href="tel:' + tel + '">' + String(C.contactPhone).replace(/[<>&]/g, '') + '</a>');
+    }
     if (C.contactEmail && /^[^\s<>"']+@[^\s<>"']+$/.test(C.contactEmail)) bits.push('<a href="mailto:' + C.contactEmail + '">' + C.contactEmail + '</a>');
-    if (bits.length) { var el = document.getElementById('contact'); el.innerHTML = 'Or reach us: ' + bits.join(' · '); el.hidden = false; }
+    if (bits.length) { var el = document.getElementById('contact'); el.innerHTML = '<span>Or reach us:</span> ' + bits.join(' '); el.hidden = false; }
   })();
 </script>
 </body>
